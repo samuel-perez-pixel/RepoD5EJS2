@@ -1,0 +1,34 @@
+API DE CASA DE REPUESTOS AUTOMOTRICES (NestJS + MongoDB)
+Base URL: http://localhost:3000
+
+1. POST /repuestos
+- Función: Crea y guarda un nuevo repuesto en MongoDB.
+- Body (JSON):
+{
+  "nombre": "Bujía de iridio",
+  "marca": "NGK",
+  "modelo": "Civic 1.8",
+  "anio": 2017,
+  "precio": 15,
+  "foto": "https://ejemplo.com/bujia-iridio.jpg"
+}
+
+2. GET /repuestos
+- Función: Obtiene el listado completo de repuestos almacenados.
+- Parámetros: Ninguno.
+
+3. GET /repuestos/:id
+- Función: Busca y devuelve un repuesto por su identificador de MongoDB.
+- Parámetro de ruta: :id (ObjectId en formato string).
+
+4. PUT /repuestos/:id
+- Función: Actualiza uno o varios campos de un repuesto existente según su :id.
+- Parámetro de ruta: :id (ObjectId en formato string).
+- Body (JSON):
+{
+  "precio": 18
+}
+
+5. DELETE /repuestos/:id
+- Función: Elimina un repuesto de MongoDB según su :id.
+- Parámetro de ruta: :id (ObjectId en formato string).
